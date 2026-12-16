@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 2%;
+}
+
+.container {
+    width: 100%;
+    height: 94vh;
+    min-height: 650px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px #00000015;
+}
+
+.left-section{
+    width: 60%;
+    height: 100vh;
+    background-color: #FBC60B;
+    position: relative;
+}
+
+.pokemon-logo img{
+    position: absolute;
+    height: 60px;
+    width: 170px;
+    top: 15px;
+    left: 20px;
+}
+
+.content-box{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 250px;
+    left: 55px;
+}
+
+.content-box h3{
+    font-size: 17px;
+}
+
+.content-box .gen{
+    letter-spacing: 5px;
+}
+
+.content-box .pokemon-name{
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.content-box p{
+    font-size: 14px;
+    width: 500px;
+}
+
+.count{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 10px;
+}
+.count span{
+    width: 40px;
+    height: 3px;
+    background-color: black;
+}
+
+.right-section{
+    position: relative;
+    width: 40%;
+    height: 100%;
+    background-color: #F9E7B4;
+}
+
+.right-section .menu img{
+    position: absolute;
+    top: 36px;
+    right: 40px;
+    height: 35px;
+    width: 35px;
+}
+
+.right-section .pokemon-image img{
+    position: absolute;
+    transform: translateX(-55%);
+    top: 85px;
+    height: 600px;
+    width: auto;
+}
+
+.dot{
+    position: absolute;
+    right: 40px;
+    display: flex;
+    gap: 10px;
+    align-items: right;
+    flex-direction: column;
+    top: 330px;
+}
+
+.right-section .dot span{
+    position: relative;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color: #FAC210;
+}
+
+.right-section .dot .active{
+    background-color: #000;
+}
